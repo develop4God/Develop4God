@@ -29,6 +29,7 @@ I design, build and ship LLM pipelines and the products around them, owning each
 | [devocionales-json](https://github.com/develop4God/devocionales-json) | Production devotional corpus with CI, pre-merge validation and duplicate checking | JSON, GitHub Actions |
 | [sanctions-check](https://github.com/develop4God/sanctions-check) | Automated SDN/OFAC screening for compliance professionals, as a web and desktop app | React, FastAPI, Electron |
 | [habitus_faith](https://github.com/develop4God/habitus_faith) | Faith-based habit tracker with an on-device TensorFlow Lite model that predicts habit abandonment | Flutter, Riverpod, TFLite |
+| [bible-mcp](https://github.com/develop4God/bible-mcp) | Read-only MCP server: agents quote verses from the Bible databases instead of from memory (10 languages, 31 versions) | Python, MCP |
 | [bible_versions](https://github.com/develop4God/bible_versions) | Multi-language Bible versions as databases | SQLite |
 
 <div align="center">

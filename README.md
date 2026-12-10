@@ -22,7 +22,7 @@ I design, build and ship LLM pipelines and the products around them, owning each
 
 | Project | What it is | Stack |
 |---|---|---|
-| [bible-mcp](https://github.com/develop4God/bible-mcp) | Read-only MCP server: agents quote verses from the Bible databases instead of from memory (10 languages, 31 versions) | Python, MCP |
+| [bible-mcp](https://github.com/develop4God/bible-mcp) | MCP server that lets agents quote verses from the Bible databases instead of from memory (10 languages, 31 versions) | Python, MCP |
 | [devocional_nuevo](https://github.com/develop4God/devocional_nuevo) | Christian Devotionals: production Flutter app on Google Play in 10 languages, including Arabic (RTL) and Hindi | Flutter, Dart, BLoC, Firebase |
 | **saas-tools** 🔒 | Live multi-tenant platform for law firms: quoting, KYC forms, risk matrix, OFAC/UN sanctions screening. Tenant isolation via JWT claim and Postgres RLS. *Private repo, walkthrough on request* | FastAPI, React, PostgreSQL (Neon), Render |
 | [DevocionalesAPI](https://github.com/develop4God/DevocionalesAPI) | Multi-provider batch pipeline that generates the devotional corpus (Anthropic, Gemini, Fireworks, DashScope, Ollama), with checkpointed, resumable runs and a cost-estimate dry-run mode | Python, LLM batch APIs |
